@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'english';
+  src: url('../public/fonts/english.ttf') format('ttf');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'bangla';
+  src: url('../public/fonts/bangla.ttf') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
